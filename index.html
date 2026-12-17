@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gyan Pathak, product and growth engineer</title>
+<meta name="claude:search" content="A personal portfolio website for a product, growth and forward deployed engineer. Each product has its own coloured section with the real website embedded in a browser frame, plus competition results with photos, an approach section, a grouped tools list, experience and contact. White base with wide bold uppercase headlines and full-width colour bands.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Kalam:wght@400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fff;--ink:#17140f;--muted:#5b554c;--line:rgba(23,20,15,.16);--marigold:#f3c318;--orange:#f2520d;--peach:#fac8b4;--peach-ink:#4d1a09;--butter:#fbeab0;--butter-ink:#463a0a;--sky:#e3eef7;--cream:#efebdf;--gut:clamp(20px,4.2vw,64px);--max:1320px;--g:clamp(14px,1.8vw,26px);--nav:72px;--hand:"Kalam","Comic Sans MS",cursive;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Archivo,ui-sans-serif,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:var(--nav);scroll-behavior:smooth}
+h1,h2,h3,p,ul,ol{margin:0}ul,ol{padding:0;list-style:none}a{color:inherit}
+.wrap{width:100%;max-width:calc(var(--max) + 2*var(--gut));margin-inline:auto;padding-inline:var(--gut)}
+.sec{position:relative;min-height:100svh;padding-block:calc(var(--nav) + clamp(28px,6vh,72px)) clamp(48px,8vh,96px)}
+.display,h3{font-weight:800;font-variation-settings:"wdth" 112;text-transform:uppercase;letter-spacing:-.025em;line-height:.93;text-wrap:balance}
+h2.display{font-size:clamp(40px,5.6vw,90px)}
+.lede{font-size:clamp(18px,1.3vw,20px);line-height:1.5}
+.sec-head{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);row-gap:18px;align-items:end;margin-bottom:clamp(28px,5vh,56px)}
+.sec-head h2{grid-column:1/8}.sec-head .lede{grid-column:8/13;max-width:46ch;color:var(--muted)}
+.hl{background:linear-gradient(var(--hl,var(--butter)),var(--hl,var(--butter))) no-repeat 0 55%/100% 82%;padding:0 .08em;margin:0 -.04em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hl-gold{--hl:var(--marigold);color:var(--ink)}.hl-white{--hl:#fff;color:var(--ink)}.hl-butter{--hl:var(--butter);color:var(--butter-ink)}.hl-peach{--hl:var(--peach);color:var(--peach-ink)}
+.btn{--bg:var(--ink);--fg:#fff;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:1.5px solid var(--bg);background:var(--bg);color:var(--fg);font-weight:650;font-size:16px;line-height:1;text-decoration:none;white-space:nowrap;transition:transform .25s}
+.btn:hover{opacity:.88}.btn:active{transform:scale(.98)}
+.btn-line{--bg:transparent;--fg:currentColor;border-color:currentColor}
+.dark .btn{--bg:#fff;--fg:var(--ink)}.dark .btn-line{--bg:transparent;--fg:#fff;border-color:rgba(255,255,255,.6)}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+@media(max-width:900px){.sec-head h2,.sec-head .lede{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:50;height:var(--nav);background:rgba(255,255,255,.97);box-shadow:0 1px 0 var(--line)}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{font-weight:800;font-variation-settings:"wdth" 112;text-transform:uppercase;letter-spacing:-.02em;font-size:20px;text-decoration:none}
+.nav-links{display:flex;align-items:center;gap:clamp(16px,1.9vw,30px)}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:550;text-decoration:none;white-space:nowrap}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+@media(max-width:1000px){.nav-links{display:none}}
+</style>
+<nav class="nav"><div class="wrap">
+<a class="logo" href="#intro">Gyan Pathak</a>
+<div class="nav-links"><a href="#stack">Stack</a><a href="#hit-hit">Products</a><a href="#results">Results</a><a href="#why">Approach</a><a href="#tools">Tools</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+<a class="btn" href="mailto:gyanpathak0007@gmail.com">Email me</a>
+</div></nav>
+
+<style>
+#intro{position:relative;height:300svh}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden;background:#fff}
+.glow{position:absolute;inset:0;background:linear-gradient(to bottom,#fff 0%,#fbe3da 22%,#f1a58c 48%,#e66a4c 72%,#d8452e 100%);opacity:var(--glow,1)}
+.giant{position:absolute;left:50%;bottom:1.5vh;transform:translateX(-50%) scale(var(--gs,1));transform-origin:50% 100%;margin:0;white-space:nowrap;font-size:clamp(48px,11vw,200px);line-height:.8;letter-spacing:-.03em;color:transparent;background:linear-gradient(to bottom,rgba(255,255,255,.75) 0%,rgba(255,255,255,.35) 55%,rgba(255,255,255,.05) 100%);-webkit-background-clip:text;background-clip:text;padding-top:.05em;opacity:var(--go,1);z-index:2;pointer-events:none}
+.intro-copy{position:absolute;left:50%;bottom:calc(min(11vw,200px)*.8 + 5vh);transform:translate(-50%,var(--iy,0));text-align:center;color:#fff;opacity:var(--io,1);z-index:5;width:min(90%,520px)}
+.intro-copy p{text-shadow:0 2px 16px rgba(60,15,5,.45);font-weight:400!important;font-size:clamp(30px,3.2vw,50px)!important;line-height:1.05!important;letter-spacing:-.02em;font-size:clamp(18px,1.6vw,24px);line-height:1.25;font-weight:600}
+.intro-copy .cue{margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:550;padding:10px 18px;border-radius:999px;background:#fff;color:var(--ink)}
+.intro-top{position:absolute;top:calc(var(--nav) + 20px);left:0;right:0;display:flex;justify-content:space-between;padding-inline:var(--gut);font-size:14px;font-weight:600;color:var(--muted);opacity:var(--io,1)}
+.fig{position:absolute;left:50%;bottom:0;width:clamp(240px,30vw,480px);height:min(78svh,720px);transform:translateX(calc(-50% + var(--fx,0px))) translateY(var(--fy,0px)) scale(var(--fs,1));transform-origin:50% 100%;perspective:1600px;z-index:3}
+.flip{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(var(--ry,0deg))}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;align-items:flex-end;justify-content:center}
+.face img{max-width:100%;max-height:100%;object-fit:contain;object-position:50% 100%;display:block}
+.face.back img{filter:contrast(1.2) brightness(.72) saturate(.9)}
+.face.front{transform:rotateY(180deg)}
+.face.front img{filter:drop-shadow(0 30px 40px rgba(77,26,9,.18))}
+.final{position:absolute;inset:0;z-index:4;pointer-events:none;opacity:var(--fo,0)}
+.final .wrap{height:100%;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:1fr auto;column-gap:var(--g);padding-top:calc(var(--nav) + clamp(20px,5vh,56px));padding-bottom:clamp(28px,5.5vh,60px)}
+.final.on{pointer-events:auto}
+.hero-copy{grid-area:1/1/auto/6;align-self:start;display:flex;flex-direction:column;gap:clamp(18px,3vh,28px);transform:translateY(var(--cy,20px))}
+.hero-copy .lede{max-width:33ch;font-size:clamp(19px,1.55vw,24px);line-height:1.42}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-fact{font-size:15px;color:var(--muted);max-width:40ch}.hero-fact strong{color:var(--ink);font-weight:650}
+.hero-title{grid-area:2/1/auto/9;align-self:end;transform:translateY(var(--cy,20px))}
+.hero-role{display:block;margin-bottom:clamp(10px,1.6vh,18px);font-size:clamp(15px,1.15vw,18px);font-weight:650;font-variation-settings:"wdth" 100;text-transform:none;letter-spacing:0;line-height:1.3}
+.hero-name{display:block;font-size:clamp(58px,9.2vw,166px);line-height:.84;letter-spacing:-.035em}
+.hero-name em{font-style:normal;color:var(--orange)}
+.hero-note{position:absolute;right:calc(var(--gut) + 2%);top:calc(var(--nav) + 9vh);z-index:5;font:clamp(22px,2vw,30px)/1.1 var(--hand);transform:rotate(-5deg);text-align:right;max-width:10ch;color:var(--orange);opacity:var(--fo,0)}
+@media(max-width:900px){#intro{height:260svh}.fig{width:min(70vw,360px);height:62svh}.final .wrap{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto}.hero-title{grid-area:1/1;align-self:start}.hero-name{font-size:clamp(44px,14vw,116px)}.hero-copy{grid-area:3/1;align-self:end;background:rgba(255,255,255,.92);padding:16px;margin-inline:-16px}.hero-fact,.hero-note{display:none}}
+</style>
+<header id="intro"><div class="stage" id="stage">
+<div class="glow"></div>
+<p class="intro-top"><span>Product and growth engineer</span><span>Portfolio 2026</span></p>
+<h1 class="giant display" aria-hidden="true">Gyan Pathak</h1>
+<div class="fig"><div class="flip"><div class="face back"><img src="img/back.png" alt=""></div><div class="face front"><img src="img/front.png" alt="Gyan Pathak"></div></div></div>
+<div class="intro-copy"><p>Where real problems<br>meet <em style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400">shipped products</em></p><span class="cue">Scroll to meet me ↓</span></div>
+<p class="hero-note">Builds it. Ships it. Grows it.</p>
+<div class="final" id="final"><div class="wrap">
+<div class="hero-copy">
+<p class="lede">I spot a gap people actually live with, build the product that closes it, and take it to the people who need it.</p>
+<div class="hero-actions"><a class="btn" href="#hit-hit">See my products</a><a class="btn btn-line" href="#contact">Get in touch</a></div>
+<p class="hero-fact"><strong>Co-founder of Food-O-Friend and Nirmaanā</strong>, founder of HIT//HIT. Open to GTM, growth, product, forward deployed and solutions engineering roles.</p>
+</div>
+<h2 class="hero-title display"><span class="hero-role">Product and growth engineer: research, product, code and go-to-market.</span><span class="hero-name">Gyan<br><em>Pathak</em></span></h2>
+</div></div>
+</div></header>
+
+<style>
+.dark{background:var(--ink);color:#fff}
+.dark .sec-head .lede{color:rgba(255,255,255,.76)}
+.layers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--g)}
+.layer{border-top:1.5px solid rgba(255,255,255,.5);padding-top:18px;display:flex;flex-direction:column;gap:12px}
+.fig{width:100%;margin-bottom:4px;--hairline-plate:#17140f;--hairline-hi:#f3c318;--hairline-edge:#d9d2c5;--hairline-mid:#6b645a;--hairline-lo:#2e2a23;--hairline-stroke:1}
+.layer .n{font:clamp(22px,2vw,28px) var(--hand);color:var(--marigold)}
+.layer h3{font-size:clamp(26px,2.4vw,38px)}
+.layer p{color:rgba(255,255,255,.76);font-size:16px}
+.layer li{padding:9px 0;border-top:1px solid rgba(255,255,255,.14);font-size:15px}
+@media(max-width:900px){.layers{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.layers{grid-template-columns:1fr}}
+</style>
+<section class="sec dark" id="stack"><div class="wrap">
+<div class="sec-head"><h2 class="display">One engineer, the whole loop.</h2><p class="lede">Most products stall between the people who build them and the people who sell them. I work on both sides of that line.</p></div>
+<div class="layers">
+<div class="layer"><div class="fig" data-fig="query"></div><span class="n">find the gap</span><h3>Research</h3><p>Real people, real problems.</p><ul><li>User conversations on the ground</li><li>Café owners, patients, first jobbers</li><li>Competitor and market scans</li></ul></div>
+<div class="layer"><div class="fig" data-fig="exploded"></div><span class="n">shape it</span><h3>Product</h3><p>The smallest version that's useful.</p><ul><li>Scope, flows and UX</li><li>Pricing and pilots</li><li>Roadmaps with my co-founders</li></ul></div>
+<div class="layer"><div class="fig" data-fig="terminal"></div><span class="n">ship it</span><h3>Engineering</h3><p>Front end to database.</p><ul><li>React, Next.js, Flutter</li><li>Python, FastAPI, Postgres</li><li>DNS and email auth</li></ul></div>
+<div class="layer"><div class="fig" data-fig="relay"></div><span class="n">grow it</span><h3>GTM</h3><p>Growth built into the product.</p><ul><li>Landing pages and waitlists</li><li>Share loops and referrals</li><li>Dashboards and automation</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.prod{background:var(--pbg);color:var(--pfg)}
+.nir{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);row-gap:36px;align-items:center}
+.nir-copy{grid-column:1/6;display:flex;flex-direction:column;gap:clamp(14px,2.2vh,22px)}
+.nir-brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px}
+.nir-brand i{width:14px;height:14px;border-radius:4px;background:var(--pacc)}
+.nir-copy .lede{opacity:.86}
+.nir-role{display:grid;gap:6px;padding:16px 18px;border:1px solid var(--pline);border-radius:14px}
+.nir-role strong{font-size:17px;font-weight:700}.nir-role span{font-size:15px;opacity:.8}
+.nir-steps{display:flex;flex-wrap:wrap;gap:8px}
+.nir-steps li{padding:7px 12px;border-radius:999px;background:var(--pchip);font-size:14px}
+.nir-actions{display:flex;flex-wrap:wrap;gap:12px}
+.nir-note{font-size:13.5px;opacity:.62;max-width:52ch}
+.prod .btn{--bg:var(--pfg);--fg:var(--pbg)}.prod .btn-line{--bg:transparent;--fg:var(--pfg);border-color:var(--pline2)}
+.browser{grid-column:7/13;border-radius:14px;overflow:hidden;background:var(--pbar);box-shadow:0 30px 60px rgba(0,0,0,.35),0 0 0 1px var(--pline)}
+.browser-bar{display:flex;align-items:center;gap:12px;height:40px;padding:0 14px;background:var(--pbar)}
+.browser-dots{display:flex;gap:6px}.browser-dots i{width:10px;height:10px;border-radius:50%;background:var(--pline2)}
+.browser-url{flex:1;display:flex;align-items:center;gap:8px;height:26px;padding:0 12px;border-radius:999px;background:var(--pchip);font-size:13px;text-decoration:none;overflow:hidden;white-space:nowrap}
+.browser-view{position:relative;height:clamp(380px,60vh,580px);overflow:hidden;background:#fff}
+.browser-view iframe{position:absolute;top:0;left:0;width:1280px;border:0;transform-origin:0 0}
+.off{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:16px;text-align:center;padding:24px;background:var(--pchip)}
+.off p{max-width:30ch;font-size:15px;opacity:.8}
+@media(max-width:900px){.nir-copy,.browser{grid-column:1/-1}}
+#hit-hit{--pbg:#0c0b0a;--pfg:#ede6d8;--pacc:#ff6a1f;--pline:rgba(237,230,216,.2);--pline2:rgba(237,230,216,.5);--pchip:rgba(237,230,216,.08);--pbar:#1a1815}
+#food-o-friend{--pbg:#4a0814;--pfg:#fbeee9;--pacc:#ff5a6e;--pline:rgba(251,238,233,.22);--pline2:rgba(251,238,233,.55);--pchip:rgba(251,238,233,.09);--pbar:#5e0d1c}
+#nirmaana{--pbg:#101b26;--pfg:#efebdf;--pacc:#fac8b4;--pline:rgba(239,235,223,.22);--pline2:rgba(239,235,223,.6);--pchip:rgba(239,235,223,.08);--pbar:#1a2632}
+#email-audit{--pbg:#f6f4ee;--pfg:#17140f;--pacc:#2b5cff;--pline:rgba(23,20,15,.16);--pline2:rgba(23,20,15,.6);--pchip:rgba(23,20,15,.06);--pbar:#e9e6dc}
+#email-audit .browser{box-shadow:0 30px 60px rgba(0,0,0,.12),0 0 0 1px var(--pline)}
+</style>
+<div id="products"></div>
+
+<style>
+.wins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,3.4vh,36px) var(--g)}
+.win{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:var(--g);padding-top:clamp(14px,2vh,22px);border-top:1.5px solid var(--ink)}
+.win-photo{margin:0;aspect-ratio:1/1;overflow:hidden;background:#eee;max-height:min(26vh,280px);width:100%}
+.win-photo img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.win:hover .win-photo img{transform:scale(1.03)}
+.win-body{display:flex;flex-direction:column;gap:6px}
+.win-when{font-size:15px;color:var(--muted)}
+.win-body h3{font-size:clamp(20px,1.6vw,25px)}
+.win-result{margin-top:auto;font-size:clamp(34px,3.6vw,58px);font-weight:800;font-variation-settings:"wdth" 112;text-transform:uppercase;letter-spacing:-.03em;line-height:.95}
+.win-note{font-size:15px;color:var(--muted)}
+@media(max-width:900px){.wins{grid-template-columns:minmax(0,1fr)}.win-photo{max-height:none}}
+@media(max-width:560px){.win{grid-template-columns:minmax(0,1fr)}.win-photo{aspect-ratio:4/3}}
+</style>
+<section class="sec" id="results"><div class="wrap">
+<div class="sec-head"><h2 class="display">Results on the clock</h2><p class="lede">Four timed competitions between 2024 and 2026, from a three-hour designathon to a 24-hour hackathon.</p></div>
+<ol class="wins">
+<li class="win"><figure class="win-photo"><img src="img/ggsipu.jpg" loading="lazy" alt="Gyan receiving a certificate on stage" style="object-position:50% 30%"></figure><div class="win-body"><p class="win-when">2024, a 3-hour designathon</p><h3>GGSIPU Delhi Designathon</h3><p class="win-result"><span class="hl hl-gold">1st place</span></p><p class="win-note">Best interface for the brief's requirements.</p></div></li>
+<li class="win"><figure class="win-photo"><img src="img/microsoft.jpg" loading="lazy" alt="Gyan beside a Microsoft sign" style="object-position:50% 46%"></figure><div class="win-body"><p class="win-when">2024, a 12-hour ideathon</p><h3>Microsoft V4C Ideathon</h3><p class="win-result">Top 15</p><p class="win-note">Through to the offline round.</p></div></li>
+<li class="win"><figure class="win-photo"><img src="img/iitd.jpg" loading="lazy" alt="Two laptops showing interface designs during the designathon" style="object-position:45% 55%"></figure><div class="win-body"><p class="win-when">2025, a 6-hour designathon</p><h3>IIT Delhi Designathon</h3><p class="win-result">Top 20</p><p class="win-note">Out of 600 teams.</p></div></li>
+<li class="win"><figure class="win-photo"><img src="img/iiitd.jpg" loading="lazy" alt="The hackathon hall at IIIT Delhi" style="object-position:40% 50%"></figure><div class="win-body"><p class="win-when">2026, a 24-hour hackathon</p><h3>IIIT Delhi ForkIt Challenge</h3><p class="win-result">Top 30</p><p class="win-note">Of 500 teams, through to round two. Our entry became Food-O-Friend.</p></div></li>
+</ol>
+</div></section>
+
+<style>
+#why{min-height:auto}
+.why-head{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);row-gap:24px;align-items:start}
+.why-head h2{grid-column:1/8}
+.why-head .sub{grid-column:1/7;color:var(--muted);font-size:17px}
+.why-side{grid-column:9/13;grid-row:1}
+.why-side h3{font-size:clamp(22px,1.9vw,28px);font-variation-settings:"wdth" 100;text-transform:none;letter-spacing:-.01em;line-height:1.15;margin-bottom:12px}
+.why-side p{font-size:17px}
+.qs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--g);margin-top:clamp(44px,8vh,80px)}
+.q{position:relative;display:flex;flex-direction:column;gap:12px}
+.q .dot{position:relative;z-index:1;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:16px;border:1.5px solid var(--ink);background:var(--paper);transition:background .4s,color .4s,border-color .4s}
+.q::before{content:"";position:absolute;top:22px;left:54px;right:calc(-1*var(--g) + 8px);height:2px;background:var(--line)}
+.q::after{content:"";position:absolute;top:22px;left:54px;width:0;height:2px;background:var(--orange);transition:width .6s ease .2s}
+.q:last-child::before,.q:last-child::after{display:none}
+.q.on .dot{background:var(--orange);border-color:var(--orange);color:#fff}
+.q.on::after{width:calc(100% - 54px + var(--g) - 8px)}
+.q h3{font-size:clamp(28px,2.6vw,42px);margin-top:8px}
+.q .ask{font-size:clamp(18px,1.4vw,21px);line-height:1.3}
+.q p:last-child{color:var(--muted);font-size:15px}
+@media(max-width:900px){.why-head h2,.why-head .sub,.why-side{grid-column:1/-1;grid-row:auto}.qs{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}.q::before,.q::after{display:none}}
+@media(max-width:540px){.qs{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="why"><div class="wrap">
+<div class="why-head">
+<h2 class="display">Before I write <span class="hl hl-peach">code</span>, I ask <span class="hl hl-butter">who</span> it's for.</h2>
+<div class="why-side"><h3>Engineering with context</h3><p>Code is the easy part. The hard part is knowing what's worth building. So before I open an editor, I want to know who has the problem, what it costs them, and what success looks like for the business.</p></div>
+<p class="sub">It's why my products start with conversations, not frameworks.</p>
+</div>
+<ol class="qs" id="qs">
+<li class="q"><span class="dot">1</span><h3>The user</h3><p class="ask">Who is actually stuck with this?</p><p>Meeting the real people, watching how they work around the problem today, and learning what they'd pay or change for a fix.</p></li>
+<li class="q"><span class="dot">2</span><h3>The gap</h3><p class="ask">What's really missing?</p><p>Separating the symptom from the cause, and checking whether anything out there already solves it well.</p></li>
+<li class="q"><span class="dot">3</span><h3>The build</h3><p class="ask">What's the simplest thing that fixes it?</p><p>Choosing the smallest scope and the right stack, so a working version reaches users in days, not months.</p></li>
+<li class="q"><span class="dot">4</span><h3>The growth</h3><p class="ask">How does it reach people and move a number?</p><p>Deciding the metric that matters and building distribution into the product, not bolting it on at the end.</p></li>
+</ol>
+</div></section>
+
+<style>
+.sec-peach{background:var(--peach);color:var(--ink)}
+.help-head{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);row-gap:20px;align-items:end}
+.help-head h2{grid-column:1/10;font-size:clamp(40px,5.4vw,88px)}
+.help-head .lede{grid-column:10/13;max-width:30ch}
+.modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--g);margin-top:clamp(36px,7vh,72px)}
+.mode{display:flex;flex-direction:column;gap:10px;padding-top:18px;border-top:1.5px solid var(--ink)}
+.fig-p{width:100%;max-width:300px;margin-bottom:6px;--hairline-plate:#fac8b4;--hairline-hi:#17140f;--hairline-edge:#4d1a09;--hairline-mid:#c98a73;--hairline-lo:#efb39b;--hairline-stroke:1}
+.mode h3{font-size:clamp(34px,3.4vw,54px)}
+.mode-tag{font-weight:700;font-size:18px}
+.mode p:last-child{color:var(--peach-ink)}
+.help-foot{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);row-gap:22px;margin-top:clamp(36px,7vh,72px);align-items:end}
+.hand-me{grid-column:1/8}.hand-me h3{font-size:18px;font-variation-settings:"wdth" 100;letter-spacing:0;margin-bottom:14px}
+.hand-me ul{display:flex;flex-wrap:wrap;gap:8px}
+.hand-me li{padding:8px 14px;border-radius:999px;border:1.5px solid var(--ink);font-size:15px;font-weight:550}
+.statement{grid-column:8/13;font:clamp(24px,2.2vw,34px)/1.15 var(--hand);transform:rotate(-2deg)}
+@media(max-width:900px){.help-head h2,.help-head .lede,.hand-me,.statement{grid-column:1/-1}.modes{grid-template-columns:1fr}}
+</style>
+<section class="sec sec-peach" id="approach"><div class="wrap">
+<div class="help-head"><h2 class="display">Spotting the gap is <span class="hl hl-white">good.</span> Shipping the fix is <span class="hl hl-butter">better.</span></h2><p class="lede">How I think about anything I work on, whether it's a product, a feature, a campaign or a client's problem.</p></div>
+<div class="modes">
+<div class="mode"><h3>Find.</h3><p class="mode-tag">The real problem before the solution.</p><p>I start with who it's for and why it matters to them. I talk to the people involved, question the brief, and make sure it's a real gap, not just an assumption.</p></div>
+<div class="mode"><h3>Build.</h3><p class="mode-tag">The simplest version that works.</p><p>I get a working version in front of real people fast, because using something teaches more than discussing it. Then I make it solid.</p></div>
+<div class="mode"><h3>Grow.</h3><p class="mode-tag">Outcomes, not just output.</p><p>I measure what people actually do, keep what works, drop what doesn't, and think about how it reaches more people from day one.</p></div>
+</div>
+<div class="help-foot">
+<div class="hand-me"><h3>Things you can hand me</h3><ul><li>Zero-to-one products</li><li>MVPs and prototypes</li><li>Landing pages and waitlists</li><li>Growth experiments</li><li>Internal tools and dashboards</li><li>Automations and AI workflows</li><li>APIs and backends</li><li>User interface</li><li>User experience</li><li>Branding</li><li>On-camera work</li></ul></div>
+<p class="statement">I want to own the outcome, not just the ticket.</p>
+</div>
+</div></section>
+
+<style>
+#tools{min-height:auto}
+.tools-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:var(--g);align-items:center;margin-bottom:clamp(28px,5vh,56px)}
+.tools-head .lede{color:var(--muted);max-width:46ch;margin-top:18px}
+.kb{max-width:440px;justify-self:end;width:100%}.kb-cap{font:20px var(--hand);color:var(--muted);text-align:center;transform:rotate(-2deg);margin-top:-6px}
+.fig-l{width:100%;--hairline-plate:#fff;--hairline-hi:#f2520d;--hairline-edge:#17140f;--hairline-mid:#b5aea3;--hairline-lo:#ebe6dd;--hairline-stroke:1}
+@media(max-width:900px){.tools-head{grid-template-columns:1fr}.kb{justify-self:start}}
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3.4vh,36px) var(--g)}
+.tg{border-top:1.5px solid var(--ink);padding-top:16px}
+.tg h3{font-size:clamp(20px,1.6vw,25px);margin-bottom:14px}
+.tg ul{display:flex;flex-wrap:wrap;gap:8px}
+.tg li{padding:8px 14px;border-radius:999px;background:#f2efe8;font-size:15px;font-weight:550}
+@media(max-width:900px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.tgrid{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="tools"><div class="wrap">
+<div class="tools-head"><div><h2 class="display">The tools I build with</h2><p class="lede">Grouped by what they do in a project, from the first line of code to the automation that keeps it running.</p></div><div class="kb"><div class="fig-l" data-fig="keyboard"></div><p class="kb-cap">Run your cursor over the keys</p></div></div>
+<div class="tgrid" id="tgrid"></div>
+</div></section>
+
+<style>
+.sec-orange{background:var(--orange);color:var(--ink)}
+.xp{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);row-gap:32px}
+.xp-list{grid-column:1/9}.xp-side{grid-column:9/13}
+.role{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:20px 0;border-top:1.5px solid var(--ink)}
+.role h3{font-size:clamp(22px,2vw,30px)}
+.role em{font-style:normal;font-weight:650;font-size:15px;white-space:nowrap}
+.role p{grid-column:1/-1;font-size:16px}
+.xp-side h3{font-size:18px;font-variation-settings:"wdth" 100;letter-spacing:0;margin-bottom:10px;padding-top:20px;border-top:1.5px solid var(--ink)}
+.xp-side p{font-size:17px}
+@media(max-width:900px){.xp-list,.xp-side{grid-column:1/-1}}
+</style>
+<section class="sec sec-orange" id="experience"><div class="wrap">
+<div class="sec-head"><h2 class="display">Four builds, all hands-on</h2><p class="lede" style="color:var(--ink)">Founder and co-founder roles where I write the code and own the growth.</p></div>
+<div class="xp">
+<div class="xp-list" id="roles"></div>
+<div class="xp-side"><h3>Looking for</h3><ul style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px"><li style="padding:7px 12px;border-radius:999px;border:1.5px solid var(--ink);font-size:14px;font-weight:600">GTM engineer</li><li style="padding:7px 12px;border-radius:999px;border:1.5px solid var(--ink);font-size:14px;font-weight:600">Growth engineer</li><li style="padding:7px 12px;border-radius:999px;border:1.5px solid var(--ink);font-size:14px;font-weight:600">Product engineer</li><li style="padding:7px 12px;border-radius:999px;border:1.5px solid var(--ink);font-size:14px;font-weight:600">Founding engineer</li><li style="padding:7px 12px;border-radius:999px;border:1.5px solid var(--ink);font-size:14px;font-weight:600">Forward deployed engineer (FDE)</li><li style="padding:7px 12px;border-radius:999px;border:1.5px solid var(--ink);font-size:14px;font-weight:600">Solutions engineer</li></ul><p>Roles where the job is to sit with the customer, find what's missing, build it, and get it to the people who need it.</p></div>
+</div>
+</div></section>
+
+<style>
+#contact{min-height:auto;padding-bottom:0}
+.contact{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);row-gap:32px;align-items:end}
+.contact-copy{grid-column:1/8;padding-bottom:clamp(40px,7vh,80px)}
+.contact-copy h2{font-size:clamp(44px,6.4vw,104px)}
+.cl{margin-top:36px}
+.cl a{text-decoration:none}.cl a:hover{text-decoration:underline}.cl div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0;border-top:1px solid rgba(255,255,255,.2);font-size:18px}
+.cl small{color:rgba(255,255,255,.6);font-size:15px}
+.contact figure{grid-column:9/13;margin:0;position:relative}
+.contact img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.contact figcaption{position:absolute;top:18px;left:-14px;background:var(--marigold);color:var(--ink);font:22px/1.1 var(--hand);padding:6px 12px;transform:rotate(-4deg)}
+.foot{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:22px 18px;border-top:1px solid rgba(255,255,255,.16);font-size:14px;color:rgba(255,255,255,.6)}
+@media(max-width:900px){.contact-copy,.contact figure{grid-column:1/-1}.contact figure{max-width:380px}}
+</style>
+<section class="sec dark" id="contact"><div class="wrap contact">
+<div class="contact-copy"><h2 class="display">Got a problem nobody's fixed yet? Let's <span class="hl hl-gold">ship it.</span></h2>
+<div class="cl"><div><span>Email</span><span style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end"><a href="mailto:gyanpathak0007@gmail.com">gyanpathak0007@gmail.com</a><button id="cp" type="button" style="font:inherit;font-size:14px;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:none;color:#fff;cursor:pointer">Copy</button></span></div><div><span>LinkedIn</span><a href="https://www.linkedin.com/in/gyan-pathak-444b94339" target="_blank" rel="noopener">gyan-pathak-444b94339 ↗</a></div><div><span>GitHub</span><a href="https://github.com/GyanPathak" target="_blank" rel="noopener">GyanPathak ↗</a></div></div>
+<div class="hero-actions" style="margin-top:28px"><a class="btn" href="mailto:gyanpathak0007@gmail.com">Email me</a><a class="btn btn-line" href="https://www.linkedin.com/in/gyan-pathak-444b94339" target="_blank" rel="noopener">LinkedIn</a></div></div>
+<figure><img src="img/contact.jpg" alt="Gyan Pathak at Cyber City, Gurugram"><figcaption>Always shipping.</figcaption></figure>
+<div class="foot"><span>© 2026 Gyan Pathak</span><span>Designed and built by me.</span></div>
+</div></section>
+
+<script src="hairline.js"></script>
+<script>
+{const intro=document.getElementById("intro"),st=document.getElementById("stage"),fin=document.getElementById("final");
+const cl=(v,a,b)=>Math.min(1,Math.max(0,(v-a)/(b-a))),ease=t=>t<.5?2*t*t:1-(-2*t+2)**2/2;
+const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function tick(){const r=intro.getBoundingClientRect(),tot=intro.offsetHeight-innerHeight,p=rm?1:Math.min(1,Math.max(0,-r.top/tot));
+const mob=innerWidth<=900,a=ease(cl(p,0,.3)),f=ease(cl(p,.2,.55)),m=ease(cl(p,.5,.85)),c=ease(cl(p,.7,.95)),S=st.style;
+S.setProperty("--io",1-a);S.setProperty("--iy",a*30+"px");
+S.setProperty("--go",1-ease(cl(p,.35,.7)));S.setProperty("--gs",1+a*.08);
+S.setProperty("--glow",1-ease(cl(p,.45,.8)));
+S.setProperty("--ry",f*180+"deg");
+const fx=mob?0:innerWidth*.24;S.setProperty("--fx",m*fx+"px");S.setProperty("--fs",1-m*(mob?.25:.06));S.setProperty("--fy",mob?-m*innerHeight*.12+"px":"0px");
+S.setProperty("--fo",c);S.setProperty("--cy",(1-c)*24+"px");fin.classList.toggle("on",c>.5)}
+addEventListener("scroll",()=>requestAnimationFrame(tick),{passive:true});addEventListener("resize",tick);tick();}
+{
+const arrow='<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M18 15V6H9"/></svg>';
+const P=[
+{id:"hit-hit",brand:"HIT//HIT",h:"Founding HIT//HIT",u:"https://hit-hit.vercel.app/",
+d:"Cafés want people talking about them, but most marketing costs money and staff time. HIT//HIT turns every table into a 60-second game: customers scan a QR, play in the browser and share a score card with the café's name on it. Every share is free word of mouth for the café, with no app and no extra work for staff.",
+role:["My role: founder, builder and marketer","I run HIT//HIT end to end. I designed and built the game, the leaderboards, the share cards and the owner dashboard, and I own go-to-market: pitching cafés, running pilots and turning players into the café's marketing."],
+chips:["Scan and play, no app","Menu items as player names","Share cards for Stories","Daily café leaderboards","Owner dashboard"],
+b:[["Visit the site","https://hit-hit.vercel.app/"],["Request a pilot","https://hit-hit.vercel.app/"]],note:"Launching January 2027. Free pilots open for cafés."},
+{id:"food-o-friend",brand:"Food-O-Friend",h:"Co-founding Food-O-Friend",u:"https://food-o-friend-waitlist.vercel.app/",
+d:"Know how a plate of everyday Indian food will sit with you, in plain words instead of calorie maths. Built for people with diabetes and people recovering from illness.",
+role:["My role: co-founder, engineer and UI/UX lead","I build the product and own its user experience and interface, from how you check a plate to how the answer reads. It began as our team's ForkIt Challenge entry at IIIT Delhi."],
+chips:["Check a plate","Portions in katoris and rotis","Rated for your carb sensitivity","Small swaps, not diets","Recovery mode, coming"],
+b:[["Join the waitlist","https://food-o-friend-waitlist.vercel.app/"]],note:"Launching January 2027. In development, waitlist open."},
+{id:"nirmaana",brand:"Nirmaanā",h:"Co-founding Nirmaanā",u:"https://nirmaana-lwo1.vercel.app/",
+d:"A financial plan that starts with your life. Nirmaanā is an early-stage platform for young Indians that begins with income, goals and real circumstances, and only then talks about products.",
+role:["My role: co-founder, acting as CEO, since August 2025","I lead development, business strategy and growth: what we build, who it's for and how it reaches young Indians. One of a founding trio with a second co-founder and a CTO."],
+chips:["Understand you","See your financial health","Set real priorities","Get a plan, not a tip","Talk to someone qualified"],
+b:[["Visit the landing page","https://nirmaana-lwo1.vercel.app/"],["Join the waitlist","https://nirmaana-lwo1.vercel.app/#waitlist"]],note:"An early-stage concept under research and design, not a live product and not financial advice."},
+{id:"email-audit",brand:"Email Audit",h:"Building Email Audit",u:"https://email-audit-henna.vercel.app/",
+d:"Type a domain and find out whether its email is set up to reach the inbox. It checks SPF, DKIM and DMARC and explains what to fix in plain English: the plumbing behind every cold-email and GTM motion.",
+role:["My role: solo builder","FastAPI backend and React front end, designed, built and shipped end to end."],
+chips:["SPF check","DKIM check","DMARC check","Plain-English fixes"],
+b:[["Try the tool","https://email-audit-henna.vercel.app/"]],note:"Live and free to use."}];
+const live=!/claude|anthropic/.test(location.hostname)&&location.protocol.startsWith("http");
+document.getElementById("products").innerHTML=P.map(p=>`<section class="sec prod" id="${p.id}"><div class="wrap nir">
+<div class="nir-copy"><p class="nir-brand"><i></i>${p.brand}</p><h2 class="display">${p.h}</h2><p class="lede">${p.d}</p>
+<div class="nir-role"><strong>${p.role[0]}</strong><span>${p.role[1]}</span></div>
+<ul class="nir-steps">${p.chips.map(c=>`<li>${c}</li>`).join("")}</ul>
+<div class="nir-actions">${p.b.map((x,i)=>`<a class="btn${i?" btn-line":""}" href="${x[1]}" target="_blank" rel="noopener">${x[0]}${i?"":arrow}</a>`).join("")}</div>
+<p class="nir-note">${p.note}</p></div>
+<div class="browser"><div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><a class="browser-url" href="${p.u}" target="_blank" rel="noopener">${p.u.replace("https://","").replace(/\/$/,"")}</a></div>
+<div class="browser-view">${live?`<iframe src="${p.u}" loading="lazy" title="${p.brand} live site"></iframe>`:`<div class="off"><p>The live ${p.brand} site loads here once this portfolio is on its own domain.</p><a class="btn" href="${p.u}" target="_blank" rel="noopener">Open ${p.brand}${arrow}</a></div>`}</div></div>
+</div></section>`).join("");
+const fit=()=>document.querySelectorAll(".browser-view iframe").forEach(f=>{const v=f.parentElement,s=v.clientWidth/1280;f.style.transform=`scale(${s})`;f.style.height=v.clientHeight/s+"px"});
+const ro=new ResizeObserver(fit);document.querySelectorAll(".browser-view").forEach(v=>ro.observe(v));
+
+const T=[["Languages",["Python","C++","TypeScript","JavaScript","HTML","CSS"]],["Frameworks",["React","Next.js","Flutter"]],["Backend and APIs",["FastAPI","REST APIs","DNS and email auth"]],["Databases",["PostgreSQL","SQL","MongoDB","Supabase"]],["Data libraries",["Pandas","NumPy","Matplotlib"]],["Automation and AI",["Claude Code","n8n"]],["Design",["Figma","Illustrator","Canva"]]];
+document.getElementById("tgrid").innerHTML=T.map(t=>`<div class="tg"><h3>${t[0]}</h3><ul>${t[1].map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
+
+document.getElementById("roles").innerHTML=[
+["Co-founder, engineer and UI/UX lead, Food-O-Friend","2026 – now","Build the product and own its user experience and interface design."],
+["Co-founder and acting CEO, Nirmaanā","Aug 2025 – now","Lead development, business strategy and growth for a financial-planning platform for young Indians."],
+["Founder, builder and marketer, HIT//HIT","2026 – now","Built the QR café game and its owner dashboard; own sales, pilots and go-to-market."],
+["Builder, Email Audit","2026","SPF, DKIM and DMARC checker with plain-English fixes, FastAPI and React."]
+].map(r=>`<div class="role"><h3>${r[0]}</h3><em>${r[1]}</em><p>${r[2]}</p></div>`).join("");
+if(window.Hairline)document.querySelectorAll("[data-fig]").forEach(el=>{const f=Hairline[el.dataset.fig];if(f)f(el,{intensity:.6,play:true,theme:el.classList.contains("fig")?"dark":"light"})});
+const qs=[...document.querySelectorAll(".q")];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){qs.forEach((q,i)=>setTimeout(()=>q.classList.add("on"),i*350));io.disconnect()}}),{threshold:.4});
+const ql=document.getElementById("qs");if(ql)io.observe(ql);
+const cp=document.getElementById("cp");if(cp)cp.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("gyanpathak0007@gmail.com");cp.textContent="Copied"}catch(e){cp.textContent="Select and copy"}setTimeout(()=>cp.textContent="Copy",2000)});
+}
+</script>
+</body>
+</html>
