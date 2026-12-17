@@ -100,7 +100,6 @@ h2.display{font-size:clamp(40px,5.6vw,90px)}
 .dark .sec-head .lede{color:rgba(255,255,255,.76)}
 .layers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--g)}
 .layer{border-top:1.5px solid rgba(255,255,255,.5);padding-top:18px;display:flex;flex-direction:column;gap:12px}
-.fig{width:100%;margin-bottom:4px;--hairline-plate:#17140f;--hairline-hi:#f3c318;--hairline-edge:#d9d2c5;--hairline-mid:#6b645a;--hairline-lo:#2e2a23;--hairline-stroke:1}
 .layer .n{font:clamp(22px,2vw,28px) var(--hand);color:var(--marigold)}
 .layer h3{font-size:clamp(26px,2.4vw,38px)}
 .layer p{color:rgba(255,255,255,.76);font-size:16px}
@@ -110,10 +109,10 @@ h2.display{font-size:clamp(40px,5.6vw,90px)}
 <section class="sec dark" id="stack"><div class="wrap">
 <div class="sec-head"><h2 class="display">One engineer, the whole loop.</h2><p class="lede">Most products stall between the people who build them and the people who sell them. I work on both sides of that line.</p></div>
 <div class="layers">
-<div class="layer"><div class="fig" data-fig="query"></div><span class="n">find the gap</span><h3>Research</h3><p>Real people, real problems.</p><ul><li>User conversations on the ground</li><li>Café owners, patients, first jobbers</li><li>Competitor and market scans</li></ul></div>
-<div class="layer"><div class="fig" data-fig="exploded"></div><span class="n">shape it</span><h3>Product</h3><p>The smallest version that's useful.</p><ul><li>Scope, flows and UX</li><li>Pricing and pilots</li><li>Roadmaps with my co-founders</li></ul></div>
-<div class="layer"><div class="fig" data-fig="terminal"></div><span class="n">ship it</span><h3>Engineering</h3><p>Front end to database.</p><ul><li>React, Next.js, Flutter</li><li>Python, FastAPI, Postgres</li><li>DNS and email auth</li></ul></div>
-<div class="layer"><div class="fig" data-fig="relay"></div><span class="n">grow it</span><h3>GTM</h3><p>Growth built into the product.</p><ul><li>Landing pages and waitlists</li><li>Share loops and referrals</li><li>Dashboards and automation</li></ul></div>
+<div class="layer"><span class="n">find the gap</span><h3>Research</h3><p>Real people, real problems.</p><ul><li>User conversations on the ground</li><li>Café owners, patients, first jobbers</li><li>Competitor and market scans</li></ul></div>
+<div class="layer"><span class="n">shape it</span><h3>Product</h3><p>The smallest version that's useful.</p><ul><li>Scope, flows and UX</li><li>Pricing and pilots</li><li>Roadmaps with my co-founders</li></ul></div>
+<div class="layer"><span class="n">ship it</span><h3>Engineering</h3><p>Front end to database.</p><ul><li>React, Next.js, Flutter</li><li>Python, FastAPI, Postgres</li><li>DNS and email auth</li></ul></div>
+<div class="layer"><span class="n">grow it</span><h3>GTM</h3><p>Growth built into the product.</p><ul><li>Landing pages and waitlists</li><li>Share loops and referrals</li><li>Dashboards and automation</li></ul></div>
 </div>
 </div></section>
 
@@ -215,7 +214,6 @@ h2.display{font-size:clamp(40px,5.6vw,90px)}
 .help-head .lede{grid-column:10/13;max-width:30ch}
 .modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--g);margin-top:clamp(36px,7vh,72px)}
 .mode{display:flex;flex-direction:column;gap:10px;padding-top:18px;border-top:1.5px solid var(--ink)}
-.fig-p{width:100%;max-width:300px;margin-bottom:6px;--hairline-plate:#fac8b4;--hairline-hi:#17140f;--hairline-edge:#4d1a09;--hairline-mid:#c98a73;--hairline-lo:#efb39b;--hairline-stroke:1}
 .mode h3{font-size:clamp(34px,3.4vw,54px)}
 .mode-tag{font-weight:700;font-size:18px}
 .mode p:last-child{color:var(--peach-ink)}
@@ -241,10 +239,9 @@ h2.display{font-size:clamp(40px,5.6vw,90px)}
 
 <style>
 #tools{min-height:auto}
-.tools-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:var(--g);align-items:center;margin-bottom:clamp(28px,5vh,56px)}
+.tools-head{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--g);align-items:center;margin-bottom:clamp(28px,5vh,56px)}
 .tools-head .lede{color:var(--muted);max-width:46ch;margin-top:18px}
 .kb{max-width:440px;justify-self:end;width:100%}.kb-cap{font:20px var(--hand);color:var(--muted);text-align:center;transform:rotate(-2deg);margin-top:-6px}
-.fig-l{width:100%;--hairline-plate:#fff;--hairline-hi:#f2520d;--hairline-edge:#17140f;--hairline-mid:#b5aea3;--hairline-lo:#ebe6dd;--hairline-stroke:1}
 @media(max-width:900px){.tools-head{grid-template-columns:1fr}.kb{justify-self:start}}
 .tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3.4vh,36px) var(--g)}
 .tg{border-top:1.5px solid var(--ink);padding-top:16px}
@@ -254,7 +251,7 @@ h2.display{font-size:clamp(40px,5.6vw,90px)}
 @media(max-width:900px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.tgrid{grid-template-columns:1fr}}
 </style>
 <section class="sec" id="tools"><div class="wrap">
-<div class="tools-head"><div><h2 class="display">The tools I build with</h2><p class="lede">Grouped by what they do in a project, from the first line of code to the automation that keeps it running.</p></div><div class="kb"><div class="fig-l" data-fig="keyboard"></div><p class="kb-cap">Run your cursor over the keys</p></div></div>
+<div class="tools-head"><div><h2 class="display">The tools I build with</h2><p class="lede">Grouped by what they do in a project, from the first line of code to the automation that keeps it running.</p></div></div>
 <div class="tgrid" id="tgrid"></div>
 </div></section>
 
@@ -300,7 +297,6 @@ h2.display{font-size:clamp(40px,5.6vw,90px)}
 <div class="foot"><span>© 2026 Gyan Pathak</span><span>Designed and built by me.</span></div>
 </div></section>
 
-<script src="hairline.js"></script>
 <script>
 {const intro=document.getElementById("intro"),st=document.getElementById("stage"),fin=document.getElementById("final");
 const cl=(v,a,b)=>Math.min(1,Math.max(0,(v-a)/(b-a))),ease=t=>t<.5?2*t*t:1-(-2*t+2)**2/2;
@@ -359,7 +355,6 @@ document.getElementById("roles").innerHTML=[
 ["Founder, builder and marketer, HIT//HIT","2026 – now","Built the QR café game and its owner dashboard; own sales, pilots and go-to-market."],
 ["Builder, Email Audit","2026","SPF, DKIM and DMARC checker with plain-English fixes, FastAPI and React."]
 ].map(r=>`<div class="role"><h3>${r[0]}</h3><em>${r[1]}</em><p>${r[2]}</p></div>`).join("");
-if(window.Hairline)document.querySelectorAll("[data-fig]").forEach(el=>{const f=Hairline[el.dataset.fig];if(f)f(el,{intensity:.6,play:true,theme:el.classList.contains("fig")?"dark":"light"})});
 const qs=[...document.querySelectorAll(".q")];
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){qs.forEach((q,i)=>setTimeout(()=>q.classList.add("on"),i*350));io.disconnect()}}),{threshold:.4});
 const ql=document.getElementById("qs");if(ql)io.observe(ql);
