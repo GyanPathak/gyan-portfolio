@@ -74,10 +74,10 @@ h2.display{font-size:clamp(40px,5.6vw,90px)}
 .stage{position:sticky;top:0;height:100svh;overflow:hidden;background:#fff}
 .glow{position:absolute;inset:0;background:linear-gradient(to bottom,#fff 0%,#fbe3da 22%,#f1a58c 48%,#e66a4c 72%,#d8452e 100%);opacity:var(--glow,1)}
 .giant{position:absolute;left:50%;bottom:1.5vh;transform:translateX(-50%) scale(var(--gs,1));transform-origin:50% 100%;margin:0;white-space:nowrap;font-size:clamp(48px,11vw,200px);line-height:.8;letter-spacing:-.03em;color:transparent;background:linear-gradient(to bottom,rgba(255,255,255,.75) 0%,rgba(255,255,255,.35) 55%,rgba(255,255,255,.05) 100%);-webkit-background-clip:text;background-clip:text;padding-top:.05em;opacity:var(--go,1);z-index:2;pointer-events:none}
-.intro-copy{position:absolute;left:50%;bottom:calc(min(11vw,200px)*.8 + 5vh);transform:translate(-50%,var(--iy,0));text-align:center;color:#fff;opacity:var(--io,1);z-index:5;width:min(90%,520px)}
+.intro-copy{pointer-events:none;position:absolute;left:50%;bottom:calc(min(11vw,200px)*.8 + 5vh);transform:translate(-50%,var(--iy,0));text-align:center;color:#fff;opacity:var(--io,1);z-index:5;width:min(90%,520px)}
 .intro-copy p{text-shadow:0 2px 16px rgba(60,15,5,.45);font-weight:400!important;font-size:clamp(30px,3.2vw,50px)!important;line-height:1.05!important;letter-spacing:-.02em;font-size:clamp(18px,1.6vw,24px);line-height:1.25;font-weight:600}
 .intro-copy .cue{margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:550;padding:10px 18px;border-radius:999px;background:#fff;color:var(--ink)}
-.intro-top{position:absolute;top:calc(var(--nav) + 20px);left:0;right:0;display:flex;justify-content:space-between;padding-inline:var(--gut);font-size:14px;font-weight:600;color:var(--muted);opacity:var(--io,1)}
+.intro-top{pointer-events:none;position:absolute;top:calc(var(--nav) + 20px);left:0;right:0;display:flex;justify-content:space-between;padding-inline:var(--gut);font-size:14px;font-weight:600;color:var(--muted);opacity:var(--io,1)}
 .fig{position:absolute;left:50%;bottom:0;width:clamp(240px,30vw,480px);height:min(78svh,720px);transform:translateX(calc(-50% + var(--fx,0px))) translateY(var(--fy,0px)) scale(var(--fs,1));transform-origin:50% 100%;perspective:1600px;z-index:3}
 .flip{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(var(--ry,0deg))}
 .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;align-items:flex-end;justify-content:center}
@@ -97,7 +97,7 @@ h2.display{font-size:clamp(40px,5.6vw,90px)}
 .hero-name{display:block;font-size:clamp(58px,9.2vw,166px);line-height:.84;letter-spacing:-.035em}
 .hero-name em{font-style:normal;color:var(--orange)}
 .hero-note{position:absolute;right:calc(var(--gut) + 2%);top:calc(var(--nav) + 9vh);z-index:5;font:clamp(22px,2vw,30px)/1.1 var(--hand);transform:rotate(-5deg);text-align:right;max-width:10ch;color:var(--orange);opacity:var(--fo,0)}
-@media(max-width:900px){#intro{height:260svh}.fig{width:min(70vw,360px);height:62svh}.final .wrap{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto}.hero-title{grid-area:1/1;align-self:start}.hero-name{font-size:clamp(44px,14vw,116px)}.hero-copy{grid-area:3/1;align-self:end;background:rgba(255,255,255,.92);padding:16px;margin-inline:-16px}.hero-fact,.hero-note{display:none}}
+@media(max-width:900px){#intro{height:260svh}.fig{width:min(70vw,360px);height:62svh}.final .wrap{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto}.hero-title{grid-area:1/1;align-self:start}.hero-name{font-size:clamp(44px,14vw,116px)}.hero-copy{grid-area:3/1;align-self:end}.hero-fact,.hero-note{display:none}}
 </style>
 <header id="intro"><div class="stage" id="stage">
 <div class="glow"></div>
@@ -298,10 +298,17 @@ h2.display{font-size:clamp(40px,5.6vw,90px)}
 
 <style>
 #contact{min-height:auto;padding-bottom:0}
-.contact{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);row-gap:32px;align-items:end}
+.contact{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);row-gap:32px;align-items:start}
 .contact-copy{grid-column:1/8;padding-bottom:clamp(40px,7vh,80px)}
 .contact-copy h2{font-size:clamp(44px,6.4vw,104px)}
 .cl{margin-top:36px}
+.mail-big{font-weight:800;font-variation-settings:"wdth" 112;font-size:clamp(20px,3vw,44px);letter-spacing:-.02em;line-height:1.05;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+.cl .soc{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:12px;margin-top:24px;padding:0;border:0}
+.sbtn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;border:1.5px solid rgba(255,255,255,.55);background:none;color:#fff;font:inherit;font-weight:650;font-size:16px;text-decoration:none;cursor:pointer}
+.plinks{display:flex;flex-direction:column;align-items:flex-start;gap:16px;padding:28px 0 36px}
+.plink{display:inline-flex;align-items:center;gap:10px;color:#fff;font-weight:650;font-size:17px;text-decoration:none}
+.plink:hover{text-decoration:underline}
+.sbtn:hover{background:#fff;color:var(--ink)}
 .cl a{text-decoration:none}.cl a:hover{text-decoration:underline}.cl div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0;border-top:1px solid rgba(255,255,255,.2);font-size:18px}
 .cl small{color:rgba(255,255,255,.6);font-size:15px}
 .contact figure{grid-column:9/13;margin:0;position:relative}
@@ -312,9 +319,11 @@ h2.display{font-size:clamp(40px,5.6vw,90px)}
 </style>
 <section class="sec dark" id="contact"><div class="wrap contact">
 <div class="contact-copy"><h2 class="display">Got a problem nobody's fixed yet? Let's <span class="hl hl-gold">ship it.</span></h2>
-<div class="cl"><div><span>Email</span><span style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end"><a href="mailto:gyanpathak0007@gmail.com">gyanpathak0007@gmail.com</a><button id="cp" type="button" style="font:inherit;font-size:14px;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:none;color:#fff;cursor:pointer">Copy</button></span></div><div><span>LinkedIn</span><a href="https://www.linkedin.com/in/gyan-pathak-444b94339" target="_blank" rel="noopener">gyan-pathak-444b94339 ↗</a></div><div><span>GitHub</span><a href="https://github.com/GyanPathak" target="_blank" rel="noopener">GyanPathak ↗</a></div></div>
-<div class="hero-actions" style="margin-top:28px"><a class="btn" href="mailto:gyanpathak0007@gmail.com">Email me</a><a class="btn btn-line" href="https://www.linkedin.com/in/gyan-pathak-444b94339" target="_blank" rel="noopener">LinkedIn</a></div></div>
-<figure><img src="img/contact.jpg" alt="Gyan Pathak at Cyber City, Gurugram"><figcaption>Always shipping.</figcaption></figure>
+<div class="cl">
+<p class="mail-big" id="mailtxt">gyanpathak0007@gmail.com</p>
+<div class="soc"><a class="sbtn" style="background:#fff;color:var(--ink);border-color:#fff" href="mailto:gyanpathak0007@gmail.com">Email me</a><button id="cp" type="button" class="sbtn">Copy email</button></div>
+</div></div>
+<figure><img src="img/contact.jpg" alt="Gyan Pathak at Cyber City, Gurugram"><figcaption>Always shipping.</figcaption><div class="plinks"><a class="plink" href="https://www.linkedin.com/in/gyan-pathak-444b94339" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#0a66c2"/><path fill="#fff" d="M7.1 9.5h-2.6V18h2.6V9.5zM5.8 5.4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM19.5 13.2c0-2.4-1.3-3.9-3.4-3.9-1.3 0-2.1.7-2.5 1.3V9.5H11V18h2.6v-4.4c0-1.2.4-2.1 1.6-2.1 1.1 0 1.6.9 1.6 2.1V18h2.7v-4.8z"/></svg>LinkedIn</a><a class="plink" href="https://github.com/GyanPathak" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a></div></figure>
 <div class="foot"><span>© 2026 Gyan Pathak</span><span>Designed and built by me.</span></div>
 </div></section>
 
@@ -328,7 +337,10 @@ S.setProperty("--io",1-a);S.setProperty("--iy",a*30+"px");
 S.setProperty("--go",1-ease(cl(p,.35,.7)));S.setProperty("--gs",1+a*.08);
 S.setProperty("--glow",1-ease(cl(p,.45,.8)));
 S.setProperty("--ry",f*180+"deg");
-const fx=mob?0:innerWidth*.24;S.setProperty("--fx",m*fx+"px");S.setProperty("--fs",1-m*(mob?.25:.06));S.setProperty("--fy",mob?-m*innerHeight*.12+"px":"0px");
+const fx=mob?0:innerWidth*.24;S.setProperty("--fx",m*fx+"px");
+if(mob){const fg=st.querySelector(".fig"),ct=st.querySelector(".hero-copy"),tt=st.querySelector(".hero-title"),sr=st.getBoundingClientRect();
+const top=tt.getBoundingClientRect().bottom-sr.top+12,bot=ct.getBoundingClientRect().top-sr.top-12,h=fg.offsetHeight,room=Math.max(120,bot-top),sc=Math.min(1,room/h),lift=sr.height-bot;
+S.setProperty("--fs",1-m*(1-sc));S.setProperty("--fy",-m*lift+"px")}else{S.setProperty("--fs",1-m*.06);S.setProperty("--fy","0px")}
 S.setProperty("--fo",c);S.setProperty("--cy",(1-c)*24+"px");fin.classList.toggle("on",c>.5)}
 addEventListener("scroll",()=>requestAnimationFrame(tick),{passive:true});addEventListener("resize",tick);tick();}
 {
@@ -379,7 +391,7 @@ document.getElementById("roles").innerHTML=[
 const qs=[...document.querySelectorAll(".q")];
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){qs.forEach((q,i)=>setTimeout(()=>q.classList.add("on"),i*350));io.disconnect()}}),{threshold:.4});
 const ql=document.getElementById("qs");if(ql)io.observe(ql);
-const cp=document.getElementById("cp");if(cp)cp.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("gyanpathak0007@gmail.com");cp.textContent="Copied"}catch(e){cp.textContent="Select and copy"}setTimeout(()=>cp.textContent="Copy",2000)});
+const cp=document.getElementById("cp");if(cp)cp.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("gyanpathak0007@gmail.com");cp.textContent="Copied"}catch(e){cp.textContent="Select and copy"}setTimeout(()=>cp.textContent="Copy email",2000)});
 }
 </script>
 </body>
