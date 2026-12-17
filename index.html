@@ -51,6 +51,16 @@ h2.display{font-size:clamp(40px,5.6vw,90px)}
 @media(max-width:900px){.sec-head h2,.sec-head .lede{grid-column:1/-1}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<style>
+.js-anim h2.display .w,.js-anim .contact-copy h2 .w{display:inline-block;overflow:clip;padding-bottom:.08em;margin-bottom:-.08em;vertical-align:top}
+.js-anim h2.display .wi{display:inline-block;transform:translateY(110%);transition:transform .9s cubic-bezier(.2,.75,.15,1)}
+.js-anim h2.display.in .wi{transform:none}
+.js-anim .hl{background-size:0% 82%;transition:background-size .8s cubic-bezier(.2,.75,.15,1) .5s}
+.js-anim .in .hl,.js-anim .hl.in{background-size:100% 82%}
+.js-anim .rise{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.75,.15,1)}
+.js-anim .rise.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js-anim h2.display .wi,.js-anim .rise{transform:none!important;opacity:1!important}.js-anim .hl{background-size:100% 82%!important}}
+</style>
 </head>
 <body>
 
@@ -279,12 +289,12 @@ h2.display{font-size:clamp(40px,5.6vw,90px)}
 <style>
 .sec-orange{background:var(--orange);color:var(--ink)}
 .xp{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);row-gap:32px}
-.xp-list{grid-column:1/9}.xp-side{grid-column:9/13}
+.xp-list{grid-column:1/8}.xp-side{grid-column:9/13;align-self:start;background:rgba(23,20,15,.1);padding:26px 26px 30px;border-radius:20px}
 .role{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:20px 0;border-top:1.5px solid var(--ink)}
 .role h3{font-size:clamp(22px,2vw,30px)}
 .role em{font-style:normal;font-weight:650;font-size:15px;white-space:nowrap}
 .role p{grid-column:1/-1;font-size:16px}
-.xp-side h3{font-size:18px;font-variation-settings:"wdth" 100;letter-spacing:0;margin-bottom:10px;padding-top:20px;border-top:1.5px solid var(--ink)}
+.xp-side h3{font-size:18px;font-variation-settings:"wdth" 100;letter-spacing:0;margin-bottom:14px}
 .xp-side p{font-size:17px}
 @media(max-width:900px){.xp-list,.xp-side{grid-column:1/-1}}
 </style>
@@ -328,6 +338,16 @@ h2.display{font-size:clamp(40px,5.6vw,90px)}
 </div></section>
 
 <script>
+{if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("js-anim");
+const split=h=>{[...h.childNodes].forEach(n=>{if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){f.append(t);return}const w=document.createElement("span");w.className="w";const i=document.createElement("span");i.className="wi";i.textContent=t;w.append(i);f.append(w)});n.replaceWith(f)}else if(n.nodeType===1&&n.tagName!=="BR"){const w=document.createElement("span");w.className="w";const i=document.createElement("span");i.className="wi";n.replaceWith(w);i.append(n);w.append(i)}})};
+const hs=[...document.querySelectorAll("h2.display")].filter(h=>!h.closest("#intro"));
+hs.forEach(h=>{split(h);h.querySelectorAll(".wi").forEach((e,k)=>e.style.transitionDelay=k*60+"ms")});
+const rs=[...document.querySelectorAll(".sec-head .lede,.layer,.nir-copy>*:not(h2),.browser,.win,.q,.mode,.tg,.role,.why-side,.help-head .lede,.hand-me,.statement,.mail-big,.soc,#contact figure,.xp-side")];
+rs.forEach(e=>e.classList.add("rise"));
+const sib=e=>{const p=e.parentElement;return p?[...p.children].filter(c=>c.classList.contains("rise")).indexOf(e):0};
+rs.forEach(e=>e.style.transitionDelay=Math.min(sib(e),6)*90+"ms");
+const io2=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io2.unobserve(en.target)}}),{threshold:.18,rootMargin:"0px 0px -8% 0px"});
+[...hs,...rs].forEach(e=>io2.observe(e))}}
 {const intro=document.getElementById("intro"),st=document.getElementById("stage"),fin=document.getElementById("final");
 const cl=(v,a,b)=>Math.min(1,Math.max(0,(v-a)/(b-a))),ease=t=>t<.5?2*t*t:1-(-2*t+2)**2/2;
 const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
